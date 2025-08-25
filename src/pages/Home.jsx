@@ -120,7 +120,7 @@ const Portfolio = () => {
   );
 
   return (
-    <div className={`${isDark ? 'dark' : 'light'} min-h-screen ${bgClass} overflow-x-hidden font-sans`}>
+    <div className={`${isDark ? 'dark' : 'light'} min-h-screen ${bgClass} overflow-x-hidden`} style={{ fontFamily: 'Poppins, sans-serif' }}>
 
       {/* Hero Section with Enhanced Video */}
       <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -237,22 +237,22 @@ const Portfolio = () => {
                 />
               </div>
               
-              <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4" style={{ fontFamily: 'monospace', letterSpacing: '0.05em' }}>Mr. Omkar Ramrao Shitole</h3>
-              <p className={`text-lg md:text-xl mb-6 ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ fontFamily: 'monospace', letterSpacing: '0.05em' }}>Entrepreneur | Pimpri-Chinchwad, Pune</p>
+              <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4" style={{ letterSpacing: '0.05em' }}>Mr. Omkar Ramrao Shitole</h3>
+              <p className={`text-lg md:text-xl mb-6 ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ letterSpacing: '0.05em' }}>Entrepreneur | Pimpri-Chinchwad, Pune</p>
               
               {/* Statistics */}
               <div className="grid grid-cols-3 gap-6 max-w-md mx-auto lg:mx-0">
                 <div className="text-center">
-                  <div className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`} style={{ fontFamily: 'monospace' }}>30</div>
-                  <div className={`text-xs md:text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ fontFamily: 'monospace', letterSpacing: '0.05em' }}>Years Old</div>
+                  <div className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`}>30</div>
+                  <div className={`text-xs md:text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ letterSpacing: '0.05em' }}>Years Old</div>
                 </div>
                 <div className="text-center">
-                  <div className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`} style={{ fontFamily: 'monospace' }}>15+</div>
-                  <div className={`text-xs md:text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ fontFamily: 'monospace', letterSpacing: '0.05em' }}>Years in Business</div>
+                  <div className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`}>15+</div>
+                  <div className={`text-xs md:text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ letterSpacing: '0.05em' }}>Years in Business</div>
                 </div>
                 <div className="text-center">
-                  <div className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`} style={{ fontFamily: 'monospace' }}>PC</div>
-                  <div className={`text-xs md:text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ fontFamily: 'monospace', letterSpacing: '0.05em' }}>Pimpri-Chinchwad</div>
+                  <div className={`text-2xl md:text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`}>PC</div>
+                  <div className={`text-xs md:text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`} style={{ letterSpacing: '0.05em' }}>Pimpri-Chinchwad</div>
                 </div>
               </div>
             </div>
@@ -260,7 +260,6 @@ const Portfolio = () => {
             {/* Bio Content */}
             <div className={`text-base md:text-lg leading-relaxed space-y-6 ${isDark ? 'text-gray-300' : 'text-gray-700'}`}
             style={{
-              fontFamily: 'monospace',
               letterSpacing: '0.05em'
             }}>
               <p>
@@ -287,21 +286,19 @@ const Portfolio = () => {
               isDark ? 'text-white' : 'text-black'
             }`}
             style={{
-              fontFamily: 'monospace',
               letterSpacing: '0.05em',
               lineHeight: '1.3'
             }}
           >
-            "FOCUS ON YOUR WORK,<br />
+            FOCUS ON YOUR WORK,<br />
             NOT ON THE REWARDS.<br />
-            SUCCESS FOLLOWS DEDICATION."
+            SUCCESS FOLLOWS DEDICATION
           </blockquote>
           
           <p className={`text-base tracking-wider ${
             isDark ? 'text-gray-400' : 'text-gray-600'
           }`}
           style={{
-            fontFamily: 'monospace',
             letterSpacing: '0.1em'
           }}>
             — INSPIRED BY BHAGAVAD GITA
@@ -380,10 +377,7 @@ const Portfolio = () => {
                 </button>
               </div>
 
-              <div className={`mt-8 pt-8 border-t ${isDark ? 'border-gray-800' : 'border-gray-200'}`}>
-                <h3 className="text-lg font-semibold mb-4">Subscribe for Thoughts & Updates</h3>
-                <p className={`${isDark ? 'text-gray-400' : 'text-gray-600'}`}>Stay connected with the latest insights and updates from my personal journey.</p>
-              </div>
+
             </div>
           </div>
         </div>
@@ -391,6 +385,8 @@ const Portfolio = () => {
 
       {/* CSS animations */}
       <style jsx>{`
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+        
         @keyframes float {
           0%, 100% { transform: translateY(0px) rotate(0deg); }
           33% { transform: translateY(-10px) rotate(120deg); }

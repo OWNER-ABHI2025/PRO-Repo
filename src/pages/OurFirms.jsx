@@ -203,24 +203,6 @@ const ProfessionalPortfolioDocument = () => {
               </div>
             </div>
           </div>
-
-          {/* Compact Achievements */}
-          <div className="mt-6 pt-6 border-t border-gray-600">
-            <h4 className={`text-sm font-bold ${isDark ? 'text-white' : 'text-gray-900'} mb-3 flex items-center`}>
-              <Award className={`w-4 h-4 mr-2 ${isDark ? 'text-gray-400' : 'text-gray-500'}`} />
-              Key Achievements
-            </h4>
-            <div className="grid grid-cols-2 gap-3">
-              {company.achievements.map((achievement, idx) => (
-                <div key={idx} className={`${isDark ? 'bg-gray-800 border-gray-600' : 'bg-gray-50 border-gray-200'} p-3 rounded-lg border`}>
-                  <div className="flex items-center space-x-2">
-                    <Star className={`w-4 h-4 flex-shrink-0 ${isDark ? 'text-gray-400' : 'text-gray-500'}`} />
-                    <span className={`${isDark ? 'text-gray-300' : 'text-gray-700'} text-sm font-medium`}>{achievement}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     );
@@ -231,10 +213,25 @@ const ProfessionalPortfolioDocument = () => {
       className={`min-h-screen transition-all duration-300 ${
         isDark
           ? 'bg-gradient-to-br from-gray-900 via-black to-gray-800'
-          : 'bg-white text-gray-900'
+          : 'relative'
       }`}
       style={isDark ? { filter: 'grayscale(100%) contrast(1.1)' } : {}}
     >
+      {/* Light mode background overlays for enhancement */}
+      {!isDark && (
+        <>
+          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-gray-100 via-white to-gray-200" />
+          <div
+            className="absolute inset-0 -z-10 opacity-20"
+            style={{
+              backgroundImage: `radial-gradient(circle at 20% 20%, rgba(0,0,0,0.08) 0%, transparent 50%),
+                                radial-gradient(circle at 80% 80%, rgba(0,0,0,0.04) 0%, transparent 50%)`,
+              mixBlendMode: 'multiply'
+            }}
+          />
+        </>
+      )}
+
       {/* Executive Summary */}
       <div className={`py-12 px-6 ${isDark ? 'bg-transparent' : ''}`}>
         <div className="max-w-7xl mx-auto">
@@ -256,25 +253,7 @@ const ProfessionalPortfolioDocument = () => {
               agriculture, fitness, and industrial services across multiple sectors of the Indian economy.
             </p>
 
-            {/* Professional Stats */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
-              <div className={`${isDark ? 'bg-gray-900 border-gray-700' : 'bg-gray-50 border-gray-200'} p-4 rounded-xl border`}>
-                <div className={`text-2xl font-bold ${isDark ? 'text-white' : 'text-gray-900'} mb-1`}>7</div>
-                <div className={`${isDark ? 'text-gray-400' : 'text-gray-600'} text-sm font-medium`}>Companies</div>
-              </div>
-              <div className={`${isDark ? 'bg-gray-900 border-gray-700' : 'bg-gray-50 border-gray-200'} p-4 rounded-xl border`}>
-                <div className={`text-2xl font-bold ${isDark ? 'text-white' : 'text-gray-900'} mb-1`}>24+</div>
-                <div className={`${isDark ? 'text-gray-400' : 'text-gray-600'} text-sm font-medium`}>Years</div>
-              </div>
-              <div className={`${isDark ? 'bg-gray-900 border-gray-700' : 'bg-gray-50 border-gray-200'} p-4 rounded-xl border`}>
-                <div className={`text-2xl font-bold ${isDark ? 'text-white' : 'text-gray-900'} mb-1`}>8+</div>
-                <div className={`${isDark ? 'text-gray-400' : 'text-gray-600'} text-sm font-medium`}>Industries</div>
-              </div>
-              <div className={`${isDark ? 'bg-gray-900 border-gray-700' : 'bg-gray-50 border-gray-200'} p-4 rounded-xl border`}>
-                <div className={`text-2xl font-bold ${isDark ? 'text-white' : 'text-gray-900'} mb-1`}>Pan</div>
-                <div className={`${isDark ? 'text-gray-400' : 'text-gray-600'} text-sm font-medium`}>India</div>
-              </div>
-            </div>
+            {/* Removed journey matrices (professional stats cards) */}
           </div>
         </div>
       </div>
@@ -349,18 +328,12 @@ const ProfessionalPortfolioDocument = () => {
                 </div>
                 
                 <div className="lg:text-center">
-                  <div className={`w-full max-w-sm mx-auto h-80 ${isDark ? 'bg-gray-800 border-gray-700' : 'bg-gray-50 border-gray-200'} border rounded-2xl flex items-center justify-center`}>
-                    <div className="text-center">
-                      <div className={`w-24 h-24 ${isDark ? 'bg-white text-black' : 'bg-black text-white'} rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg`}>
-                        <span className="text-2xl font-bold">OS</span>
-                      </div>
-                      <div className={`text-xl font-bold ${isDark ? 'text-white' : 'text-gray-900'} mb-1`}>
-                        Omkar Shitole
-                      </div>
-                      <div className={`${isDark ? 'text-gray-400' : 'text-gray-600'} font-semibold text-sm`}>
-                        Chairman & Founder
-                      </div>
-                    </div>
+                  <div className={`w-full max-w-sm mx-auto h-80 ${isDark ? 'bg-gray-800 border-gray-700' : 'bg-gray-50 border-gray-200'} border rounded-2xl overflow-hidden flex items-center justify-center`}>
+                    <img 
+                      src="images/img1.jpg" 
+                      alt="Omkar Ramrao Shitole - Founder & Chairman"
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                 </div>
               </div>

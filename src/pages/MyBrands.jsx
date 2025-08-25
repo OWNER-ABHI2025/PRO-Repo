@@ -201,23 +201,6 @@ const ActvFitBrandPage = () => {
         </div>
       </div>
 
-      {/* Key Performance Indicators */}
-      <div className={`py-16 ${isDark ? 'bg-gray-900/50' : 'bg-white'}`}>
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className={`text-3xl font-bold mb-4 ${isDark ? 'text-white' : 'text-gray-900'}`}>Performance Metrics</h2>
-            <p className={`max-w-2xl mx-auto ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-              Quantifiable results demonstrating our strategic approach to market leadership
-            </p>
-          </div>
-          
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <StatCard value="127%" label="YoY Growth" trend="+23%" icon={TrendingUp} />
-            <StatCard value="94%" label="Customer Satisfaction" trend="+12%" icon={Heart} />
-          </div>
-        </div>
-      </div>
-
       {/* Executive Navigation */}
       <div className={`py-16 ${isDark ? 'bg-gray-800/50' : 'bg-gray-50'}`}>
         <div className="max-w-7xl mx-auto px-6">
@@ -251,82 +234,6 @@ const ActvFitBrandPage = () => {
               onClick={() => setActiveSection(3)} 
             />
           </div>
-        </div>
-      </div>
-
-      {/* Founder Executive Profile */}
-      <div className={`py-20 ${isDark ? 'bg-gray-900/50' : 'bg-white'}`}>
-        <div className="max-w-7xl mx-auto px-6">
-          <ProfessionalCard variant="featured" delay={100}>
-            <div className="p-12">
-              <div className="grid lg:grid-cols-2 gap-12 items-center">
-                <div>
-                  <div className="flex items-center space-x-4 mb-8">
-                    <div className={`w-20 h-20 ${isDark ? 'bg-gray-600' : 'bg-gradient-to-r from-orange-500 via-red-500 to-pink-600'} rounded-full p-1`}>
-                      <div className={`w-full h-full rounded-full flex items-center justify-center ${
-                        isDark ? 'bg-gray-800' : 'bg-white'
-                      }`}>
-                        <span className={`text-2xl font-bold ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>OS</span>
-                      </div>
-                    </div>
-                    <div>
-                      <h3 className={`text-3xl font-bold ${isDark ? 'text-white' : 'text-gray-900'}`}>Omkar Ramrao Shitole</h3>
-                      <p className={`${isDark ? 'text-gray-400' : 'text-orange-500'} font-semibold`}>Founder & Chief Executive Officer</p>
-                      <p className={isDark ? 'text-gray-400' : 'text-gray-600'}>Strategic Business Leader</p>
-                    </div>
-                  </div>
-                  
-                  <div className="space-y-6">
-                    <div>
-                      <h4 className={`text-xl font-bold mb-3 ${isDark ? 'text-white' : 'text-gray-900'}`}>Executive Summary</h4>
-                      <p className={`leading-relaxed ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
-                        Visionary entrepreneur who transformed a 45kg fitness journey into India's fastest-growing 
-                        premium fitness brand. Expert in strategic business development, operational excellence, 
-                        and market expansion.
-                      </p>
-                    </div>
-                    
-                    <div>
-                      <h4 className={`text-xl font-bold mb-3 ${isDark ? 'text-white' : 'text-gray-900'}`}>Strategic Philosophy</h4>
-                      <p className={`leading-relaxed ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
-                        Leverages ancient wisdom principles with modern business strategies to create 
-                        sustainable competitive advantages and build authentic brand communities.
-                      </p>
-                    </div>
-                    
-                    <div className="grid grid-cols-2 gap-4">
-                      <div className={`p-4 rounded-lg ${isDark ? 'bg-gray-700/50' : 'bg-blue-50'}`}>
-                        <div className={`text-2xl font-bold ${isDark ? 'text-gray-300' : 'text-blue-500'}`}>2017</div>
-                        <div className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>Company Founded</div>
-                      </div>
-                      <div className={`p-4 rounded-lg ${isDark ? 'bg-gray-700/50' : 'bg-green-50'}`}>
-                        <div className={`text-2xl font-bold ${isDark ? 'text-gray-300' : 'text-green-500'}`}>Premium+</div>
-                        <div className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>Brand Position</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div className="relative">
-                  <ProfessionalCard className="p-4">
-                    <img 
-                      src='/images/img1.jpg'
-                      alt="Omkar Shitole - CEO"
-                      className={`w-full h-96 object-cover rounded-xl transition-all duration-300 ${
-                        isDark ? 'filter grayscale' : ''
-                      }`}
-                      onError={(e) => {
-                        e.target.style.display = 'none';
-                        const bgClass = isDark ? 'from-gray-800 to-gray-900' : 'from-orange-100 to-red-100';
-                        const textClass = isDark ? 'text-white' : 'text-gray-800';
-                        e.target.parentNode.innerHTML = `<div class="w-full h-96 bg-gradient-to-br ${bgClass} rounded-xl flex items-center justify-center"><div class="text-center"><div class="w-20 h-20 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center mx-auto mb-4"><span class="text-2xl font-bold text-white">OS</span></div><div class="text-xl font-bold ${textClass}">Omkar Shitole</div><div class="text-gray-600">CEO & Founder</div></div></div>`;
-                      }}
-                    />
-                  </ProfessionalCard>
-                </div>
-              </div>
-            </div>
-          </ProfessionalCard>
         </div>
       </div>
 
